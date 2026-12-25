@@ -215,3 +215,8 @@ Hash-chained ledger for this lane. Each block carries the SHA-256 of the previou
 - prev_hash: b0b2f11ede633dbc70f766c47671342134cabaca05ed0ea4d51890ee48c26d14
 - hash: 721fce5723d071837d40ebf14007ec42ee11548288f63752998fc5a21f07edd8
 - severity: fix | fixer: Emrys Calloway (coordinator) with Wystan Pryce, Galina Petrova, Piotr Rothwell, Elior Benally, Astrid Nyholm on their own lanes | state at entry: FIX RUN Dec 25, 2026 PM
+
+## Block 43 — FIX-03 — FIX-03: completion run landed Wystan Pryce's re-delivered packet (SF-01..SF-08), corrected SF-23 on the completed Edgar's Life push (ls-remote 01573a6e), and recorded Edgar's standing fact (sweep-and-fix is essential canon; the Studio nested copy is its designated backup mirror)
+- prev_hash: 721fce5723d071837d40ebf14007ec42ee11548288f63752998fc5a21f07edd8
+- hash: c859d9758224cc721029b4c6a9db84683a52fb567bc0dd49f48409add77df0f3
+- severity: fix | fixer: Emrys Calloway (coordinator, re-spawned after the wedge) | state at entry: COMPLETION RUN Dec 25, 2026, ~3:38 PM ET

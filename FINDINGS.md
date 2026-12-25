@@ -173,7 +173,7 @@
 - **Severity:** blocks work
 - **Surface:** ~/workspace/Chaucer/ (detail + proof: lanes/ section file of Piotr Rothwell)
 - **Owner:** Owning lanes
-- **State:** OPEN — re-verified Dec 25 PM (all 4 repos clean; CHANGE: Edgar's Life top level now HAS origin chaucer-archive but still no upstream; the 2 nested Life repos + master-list-update-2026-12-24 still have no remote); blocker: Edgar's Life push destination still unnamed by Edgar (Q1) — no remote invented
+- **State:** OPEN — CORRECTED Dec 25, 2026, ~3:40 PM ET (completion run): the Q1 blocker is RESOLVED — Edgar named the destination in his Dec 25 order and the Edgar's Life push COMPLETED under Stefan Kovac's lane (receipt: `git ls-remote` on chaucer-archive → `01573a6e8a2d72b686c4a48bd792ee28f5c2b7b1 refs/heads/edgars-life`; re-verified this run: Life origin = de0la0cruz/chaucer-archive, local main at 01573a6, no upstream set). Remaining, exactly: (a) upstream tracking not set on the Edgar's Life top-level repo; (b) the 2 nested Life repos + master-list-update-2026-12-24 still have no remote. Owner: Git & Mirrors lane / Piotr Rothwell with the owning lanes. No longer dependent on Edgar.
 - **Lesson:** A repo with no remote is one disk failure from loss; its local-only state is stated wherever it is cited.
 
 ### SF-24 — [F4, Piotr Rothwell] Main Chaucer repo is dirty: 34 porcelain lines (0 staged, 8 unstaged modified, 26 untracked), HEAD bfc723a1
@@ -294,3 +294,9 @@
 - **Owner:** Cosmos lane
 - **State:** OPEN — FIX-PREPARED Dec 25 PM (ledger folder re-counted: 55 files / 242,419,439 B, unchanged; NOT-LIVE marker README text drafted in Elior Benally's packet); routed to Cosmos lane; nothing written into that folder
 - **Lesson:** A ledger folder holds the ledger; staging copies live under a staging name.
+
+## Standing fact appended Dec 25, 2026, ~3:35 PM ET (Edgar's ruling; superseding note, appended only)
+
+- **This folder is essential canon.** The sweep-and-fix folder (~/workspace/Chaucer/sweep-and-fix/) is the repair crew's canonical record — the findings catalog and the fix receipts for the whole Chaucer tree — and it stays within the tree as canon.
+- **The Studio-side nested copy is its designated backup mirror.** The copy at CloudDocs/Chaucer/sweep-and-fix/sweep-and-fix/ on the Studio (landed one level deep by the rsync-nesting bug) is NOT a defect to remove: by Edgar's ruling it is kept as this folder's backup mirror, refreshed daily by the sharding run. Never move it, never delete it, never treat its nested location as a finding.
+- **Bearing on SF-28:** SF-28's mirror leg stands as recorded (the Dec 25 queue job failed read-back on the nesting cause); the refresh route for the designated mirror is the daily sharding run, and the re-queue at the transfer-queue durable-fix cutover remains the transfer-queue lane's step. The nested copy's existence and location are settled by this ruling, not by SF-28.
