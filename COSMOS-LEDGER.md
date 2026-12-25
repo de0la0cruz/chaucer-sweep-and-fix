@@ -210,3 +210,8 @@ Hash-chained ledger for this lane. Each block carries the SHA-256 of the previou
 - prev_hash: 53326a1e96dd4ebca0163706ea493c1875418a5059880056b354f6a6fef19d35
 - hash: b0b2f11ede633dbc70f766c47671342134cabaca05ed0ea4d51890ee48c26d14
 - severity: fix | fixer: coordinator build (Emrys Calloway), receipts in FIXES.md | writer verification pass by Astrid Nyholm BLOCKED by an execution-risk check on git operations in this folder — named in FIXES.md, not claimed
+
+## Block 42 — FIX-02 — FIX-02: Dec 25 PM fix run closed SF-15, SF-16 (Edgar's ruling: Dioses canon 1001), SF-17 (Historias 6,969 aligned), SF-18, SF-20, SF-36, SF-38, SF-39; 15 findings FIX-PREPARED and routed; 14 re-verified open with owners named; SF-30 fixed-by-record
+- prev_hash: b0b2f11ede633dbc70f766c47671342134cabaca05ed0ea4d51890ee48c26d14
+- hash: 721fce5723d071837d40ebf14007ec42ee11548288f63752998fc5a21f07edd8
+- severity: fix | fixer: Emrys Calloway (coordinator) with Wystan Pryce, Galina Petrova, Piotr Rothwell, Elior Benally, Astrid Nyholm on their own lanes | state at entry: FIX RUN Dec 25, 2026 PM
