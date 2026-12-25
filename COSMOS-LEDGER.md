@@ -205,3 +205,8 @@ Hash-chained ledger for this lane. Each block carries the SHA-256 of the previou
 - prev_hash: 4e0733ae97264258e65dc77b1bb743a6fa72714c5704d6a378c956030cbd2169
 - hash: 53326a1e96dd4ebca0163706ea493c1875418a5059880056b354f6a6fef19d35
 - severity: cosmetic | reader: Elior Benally (F8) | state at entry: OPEN
+
+## Block 41 — FIX-01 — FIX-01: lane build closed SF-22 (GitHub repo created + pushed + read back), SF-32 (folder is now a git tree), SF-33 (FINDINGS.md + COSMOS-LEDGER.md + FIXES.md created)
+- prev_hash: 53326a1e96dd4ebca0163706ea493c1875418a5059880056b354f6a6fef19d35
+- hash: b0b2f11ede633dbc70f766c47671342134cabaca05ed0ea4d51890ee48c26d14
+- severity: fix | fixer: coordinator build (Emrys Calloway), receipts in FIXES.md | writer verification pass by Astrid Nyholm BLOCKED by an execution-risk check on git operations in this folder — named in FIXES.md, not claimed
